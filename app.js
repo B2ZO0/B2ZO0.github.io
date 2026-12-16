@@ -77,6 +77,19 @@
     items.forEach(function (el) { el.classList.add('is-in'); });
   }
 
+  // ------------------------------------------------ titres de section : le néon s'allume en arrivant à l'écran
+  var heads = Array.prototype.slice.call(document.querySelectorAll('.h'));
+  if ('IntersectionObserver' in window) {
+    var lighter = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('is-lit'); lighter.unobserve(en.target); }
+      });
+    }, { threshold: 0.6 });
+    heads.forEach(function (h) { lighter.observe(h); });
+  } else {
+    heads.forEach(function (h) { h.classList.add('is-lit'); });
+  }
+
   // ------------------------------------------------ fil de veille (page Veille)
   var list = document.getElementById('feedList');
   if (list) {
