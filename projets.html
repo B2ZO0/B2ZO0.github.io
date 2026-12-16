@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projets et procédures · Enzo MARECHAL</title>
-  <meta name="description" content="15 procédures pas à pas et un projet de groupe : GPO, PowerShell, MDT, Vaultwarden, Active Directory, GLPI, pfSense, MariaDB Galera, snapshots Proxmox, Zabbix, Ansible, Cisco, câblage, fibre.">
+  <meta name="description" content="12 procédures pas à pas et un projet de groupe : GPO, PowerShell, MDT, Vaultwarden, Active Directory, GLPI, pfSense, MariaDB Galera, snapshots Proxmox, Zabbix, Ansible, Cisco, câblage, fibre.">
   <meta name="author" content="Enzo MARECHAL">
   <meta name="theme-color" content="#11141d">
   <meta property="og:title" content="Projets et procédures · Enzo MARECHAL">
-  <meta property="og:description" content="15 procédures pas à pas et un projet de groupe : GPO, PowerShell, MDT, Vaultwarden, Active Directory, GLPI, pfSense, MariaDB Galera, snapshots Proxmox, Zabbix, Ansible, Cisco, câblage, fibre.">
+  <meta property="og:description" content="12 procédures pas à pas et un projet de groupe : GPO, PowerShell, MDT, Vaultwarden, Active Directory, GLPI, pfSense, MariaDB Galera, snapshots Proxmox, Zabbix, Ansible, Cisco, câblage, fibre.">
   <meta property="og:image" content="https://enzomarechal.fr/enzo.jpeg">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -56,7 +56,7 @@
   <main class="main" id="contenu">
 
     <section class="sec">
-      <header class="phead reveal"><p class="kicker">30 projets · 15 procédures</p><h1>Mes projets</h1><p class="lead">Du Bac Pro à aujourd'hui : ce que j'ai fait en entreprise, en formation et dans mon lab. Les plus importants ont leur procédure complète, avec un schéma et les commandes.</p></header>
+      <header class="phead reveal"><p class="kicker">27 projets · 12 procédures</p><h1>Mes projets</h1><p class="lead">Du Bac Pro à aujourd'hui : ce que j'ai fait en entreprise, en formation et dans mon lab. Les plus importants ont leur procédure complète, avec un schéma et les commandes.</p></header>
       <p class="jump reveal"><a href="#entreprise">En entreprise</a><a href="#lab">Dans mon lab</a><a href="#bts">BTS SIO</a><a href="#bacpro">Bac Pro</a><a href="#perso">Projet perso</a></p>
     </section>
     <section class="sec" id="entreprise"><h2 class="h">En entreprise et en stage</h2><div class="docs"><article class="doc reveal">
@@ -67,15 +67,6 @@
     <p>Lecteurs réseau, imprimantes et sécurité, ciblés par groupe, testés avec gpresult.</p>
     <p class="doc__files"><span>Fichiers :</span> <a href="scripts/gpo/gpo.ps1" target="_blank" rel="noopener">gpo.ps1</a></p>
     <div class="doc__btns"><button class="btn btn--sm" type="button" data-doc="gpo">Lire</button><a class="btn btn--sm btn--ghost" href="procedures/procedure-gpo.pdf" target="_blank" rel="noopener">PDF</a></div>
-  </div>
-</article><article class="doc reveal">
-  <button class="doc__cover" type="button" data-doc="deploiement-silencieux" aria-label="Lire : Installer un logiciel en silencieux sur tout le parc"><img src="schemas/deploiement.svg" alt="" loading="lazy"></button>
-  <div class="doc__body">
-    <p class="doc__kicker">PowerShell · Procédure de 2 pages</p>
-    <h3>Installer un logiciel en silencieux sur tout le parc</h3>
-    <p>À distance, sans fenêtre, programmé la nuit, avec un rapport poste par poste.</p>
-    <p class="doc__files"><span>Fichiers :</span> <a href="scripts/deploiement-silencieux/deploiement.ps1" target="_blank" rel="noopener">deploiement.ps1</a> <a href="scripts/deploiement-silencieux/script-demarrage.ps1" target="_blank" rel="noopener">script-demarrage.ps1</a></p>
-    <div class="doc__btns"><button class="btn btn--sm" type="button" data-doc="deploiement-silencieux">Lire</button><a class="btn btn--sm btn--ghost" href="procedures/procedure-deploiement-silencieux.pdf" target="_blank" rel="noopener">PDF</a></div>
   </div>
 </article><article class="doc reveal">
   <button class="doc__cover" type="button" data-doc="mdt-wds" aria-label="Lire : Installer Windows automatiquement avec MDT et WDS"><img src="schemas/mdt.svg" alt="" loading="lazy"></button>
@@ -94,15 +85,6 @@
     <p>Docker, HTTPS, comptes sur invitation, double authentification, sauvegarde testée.</p>
     <p class="doc__files"><span>Fichiers :</span> <a href="scripts/vaultwarden/compose.yaml" target="_blank" rel="noopener">compose.yaml</a> <a href="scripts/vaultwarden/Caddyfile" target="_blank" rel="noopener">Caddyfile</a> <a href="scripts/vaultwarden/sauvegarde.sh" target="_blank" rel="noopener">sauvegarde.sh</a></p>
     <div class="doc__btns"><button class="btn btn--sm" type="button" data-doc="vaultwarden">Lire</button><a class="btn btn--sm btn--ghost" href="procedures/procedure-vaultwarden.pdf" target="_blank" rel="noopener">PDF</a></div>
-  </div>
-</article><article class="doc reveal">
-  <button class="doc__cover" type="button" data-doc="pc-rallumage" aria-label="Lire : Trouver pourquoi un PC se rallume tout seul"><img src="schemas/rallumage.svg" alt="" loading="lazy"></button>
-  <div class="doc__body">
-    <p class="doc__kicker">Dépannage · Procédure de 2 pages</p>
-    <h3>Trouver pourquoi un PC se rallume tout seul</h3>
-    <p>Un diagnostic à distance en PowerShell, sans rien changer ni déranger l&#x27;utilisateur.</p>
-    <p class="doc__files"><span>Fichiers :</span> <a href="scripts/pc-rallumage/diagnostic-reveil.ps1" target="_blank" rel="noopener">diagnostic-reveil.ps1</a></p>
-    <div class="doc__btns"><button class="btn btn--sm" type="button" data-doc="pc-rallumage">Lire</button><a class="btn btn--sm btn--ghost" href="procedures/procedure-pc-rallumage.pdf" target="_blank" rel="noopener">PDF</a></div>
   </div>
 </article></div><div class="pcards"><article class="pcard reveal"><span class="card__ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><div><p class="pcard__ctx">Stage · Chauvin Arnoux · 2023</p><h4>Chiffrement des postes avec Cryhod</h4><p>Mise en place du chiffrement des postes avec Cryhod et rédaction de la documentation, déploiement de postes avec MDT, configuration de switchs.</p><p class="pcard__tools">Cryhod · MDT · switchs · VLAN</p></div></article><article class="pcard reveal"><span class="card__ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span><div><p class="pcard__ctx">Stage · Cœur Côte Fleurie · 2023</p><h4>Zabbix pour superviser le réseau</h4><p>Installation de Zabbix et ajout des équipements réseau. C'est là que j'ai découvert la supervision.</p><p class="pcard__tools">Zabbix · Linux · réseau</p></div></article></div></section>
     <section class="sec" id="lab"><h2 class="h">Dans mon lab</h2><p class="reveal">Les machines de <a href="lab.html">mon lab Proxmox</a>, chacune avec sa procédure.</p><div class="docs"><article class="doc reveal">
@@ -131,15 +113,6 @@
     <p>Les serveurs et les postes dans deux VLAN, tout bloqué entre les deux sauf l&#x27;utile, et chaque règle testée.</p>
     
     <div class="doc__btns"><button class="btn btn--sm" type="button" data-doc="pfsense">Lire</button><a class="btn btn--sm btn--ghost" href="procedures/procedure-pfsense.pdf" target="_blank" rel="noopener">PDF</a></div>
-  </div>
-</article><article class="doc reveal">
-  <button class="doc__cover" type="button" data-doc="snapshots-proxmox" aria-label="Lire : Faire un snapshot avant une modif"><img src="schemas/snapshots.svg" alt="" loading="lazy"></button>
-  <div class="doc__body">
-    <p class="doc__kicker">Proxmox · Procédure de 2 pages</p>
-    <h3>Faire un snapshot avant une modif</h3>
-    <p>Avant une mise à jour ou un changement : un snapshot, et un retour en arrière en une minute si ça casse.</p>
-    
-    <div class="doc__btns"><button class="btn btn--sm" type="button" data-doc="snapshots-proxmox">Lire</button><a class="btn btn--sm btn--ghost" href="procedures/procedure-snapshots-proxmox.pdf" target="_blank" rel="noopener">PDF</a></div>
   </div>
 </article><article class="doc reveal">
   <button class="doc__cover" type="button" data-doc="zabbix-grafana" aria-label="Lire : Superviser ses serveurs avec Zabbix et Grafana"><img src="img/grafana-annote.jpg" alt="" loading="lazy"></button>

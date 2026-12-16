@@ -4,11 +4,6 @@ window.DOCS = {
   "pages": 2,
   "pdf": "procedures/procedure-gpo.pdf"
  },
- "deploiement-silencieux": {
-  "title": "Installer un logiciel en silencieux sur tout le parc",
-  "pages": 2,
-  "pdf": "procedures/procedure-deploiement-silencieux.pdf"
- },
  "mdt-wds": {
   "title": "Installer Windows automatiquement avec MDT et WDS",
   "pages": 3,
@@ -18,11 +13,6 @@ window.DOCS = {
   "title": "Un gestionnaire de mots de passe pour l'équipe : Vaultwarden",
   "pages": 3,
   "pdf": "procedures/procedure-vaultwarden.pdf"
- },
- "pc-rallumage": {
-  "title": "Trouver pourquoi un PC se rallume tout seul",
-  "pages": 2,
-  "pdf": "procedures/procedure-pc-rallumage.pdf"
  },
  "active-directory": {
   "title": "Active Directory : un domaine, des OU et des comptes en masse",
@@ -38,11 +28,6 @@ window.DOCS = {
   "title": "pfSense : séparer le réseau du lab en VLAN et filtrer",
   "pages": 2,
   "pdf": "procedures/procedure-pfsense.pdf"
- },
- "snapshots-proxmox": {
-  "title": "Faire un snapshot avant une modif",
-  "pages": 2,
-  "pdf": "procedures/procedure-snapshots-proxmox.pdf"
  },
  "zabbix-grafana": {
   "title": "Superviser ses serveurs avec Zabbix et Grafana",
