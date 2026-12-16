@@ -1,9 +1,4 @@
 window.DOCS = {
- "gpo": {
-  "title": "Configurer les postes avec des GPO",
-  "pages": 2,
-  "pdf": "procedures/procedure-gpo.pdf"
- },
  "mdt-wds": {
   "title": "Installer Windows automatiquement avec MDT et WDS",
   "pages": 3,
