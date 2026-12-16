@@ -1,0 +1,15 @@
+# Une base de données sur deux sites : MariaDB Galera et HAProxy
+# Enzo MARECHAL · extrait de la procédure · noms et adresses d'exemple
+
+[galera]
+wsrep_on                 = ON
+wsrep_provider           = /usr/lib/galera/libgalera_smm.so
+wsrep_cluster_name       = "cluster-pods"
+wsrep_cluster_address    = "gcomm://172.16.1.21,172.16.1.22,172.16.2.21"
+wsrep_node_address       = "172.16.1.21"     # à changer sur chaque nœud
+wsrep_node_name          = "galera1"         # à changer sur chaque nœud
+wsrep_sst_method         = rsync
+binlog_format            = row
+default_storage_engine   = InnoDB
+innodb_autoinc_lock_mode = 2
+bind-address             = 0.0.0.0
