@@ -1,9 +1,19 @@
-# Un gestionnaire de mots de passe pour l'équipe : Vaultwarden
-# Enzo MARECHAL · extrait de la procédure · noms et adresses d'exemple
-
 #!/bin/bash
-# /opt/vaultwarden/sauvegarde.sh, planifié avec cron
-J=$(date +%F)
-sqlite3 /opt/vaultwarden/vw-data/db.sqlite3 ".backup '/sauvegardes/db-$J.sqlite3'"
-tar czf /sauvegardes/vw-fichiers-$J.tgz -C /opt/vaultwarden vw-data/attachments vw-data/rsa_key.pem
-find /sauvegardes -mtime +30 -delete      # garder 30 jours
+# Exemple local pour SQLite. Vérifier la restauration sur une instance isolée.
+set -euo pipefail
+umask 077
+cd /opt/vaultwarden
+test -f vw-data/db.sqlite3
+test -f vw-data/rsa_key.pem
+install -d -m 700 /sauvegardes/vaultwarden
+dossier=$(mktemp -d "/sauvegardes/vaultwarden/$(date +%F-%H%M%S)-XXXXXX")
+sqlite3 -readonly vw-data/db.sqlite3 ".backup '$dossier/db.sqlite3'"
+[[ "$(sqlite3 -readonly "$dossier/db.sqlite3" 'PRAGMA integrity_check;')" == "ok" ]]
+elements=(vw-data/rsa_key.pem)
+for chemin in vw-data/attachments vw-data/sends vw-data/config.json; do
+  if [[ -e "$chemin" ]]; then elements+=("$chemin"); fi
+done
+tar czf "$dossier/vw-fichiers.tgz" "${elements[@]}"
+tar tzf "$dossier/vw-fichiers.tgz" >/dev/null
+# Pas de purge automatique. Protéger la sauvegarde et définir une rétention dédiée.
+printf 'Copie locale créée dans %s\n' "$dossier"
