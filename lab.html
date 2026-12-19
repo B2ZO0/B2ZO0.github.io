@@ -1,1 +1,106 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Enzo Marechal</title><meta http-equiv="refresh" content="0;url=index.html#homelab"></head><body><a href="index.html#homelab">Consulter le portfolio</a></body></html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mon lab · Enzo MARECHAL</title>
+  <meta name="description" content="Le lab Proxmox d&#x27;Enzo MARECHAL : pfSense et ses VLAN, un contrôleur de domaine, GLPI, Zabbix et Grafana, un snapshot avant chaque modification. Schéma et procédures.">
+  <meta name="author" content="Enzo MARECHAL">
+  <meta name="theme-color" content="#090a0b">
+  <meta property="og:title" content="Mon lab · Enzo MARECHAL">
+  <meta property="og:description" content="Le lab Proxmox d&#x27;Enzo MARECHAL : pfSense et ses VLAN, un contrôleur de domaine, GLPI, Zabbix et Grafana, un snapshot avant chaque modification. Schéma et procédures.">
+  <meta property="og:image" content="https://enzomarechal.fr/enzo.jpeg">
+  <link rel="icon" href="em.svg">
+  <link rel="preload" href="fonts/Geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="base.css?v=1">
+  <link rel="stylesheet" href="style.css?v=9">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="page-lab">
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2.3" y="4.3" width="19.4" height="15.4" rx="3"/><path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+    <filter id="portrait" color-interpolation-filters="sRGB" x="0%" y="0%" width="100%" height="100%"><feColorMatrix type="matrix" values=".265 .9 .115 0 -.19 .265 .9 .115 0 -.19 .265 .9 .115 0 -.19  4 5 4 0 -.53"/></filter>
+  </svg>
+  <header><div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Enzo Marechal · Accueil"><img src="em.svg" alt="" width="67"></a>
+    <nav id="nav" aria-label="Navigation principale">
+<a href="index.html">Accueil</a>
+<a href="projets.html">Projets</a>
+<a href="lab.html" aria-current="page">Mon lab</a>
+<a href="parcours.html">Parcours</a>
+<a href="veille.html">Veille</a>
+    </nav>
+    <div class="tools">
+      <a class="btn small" href="CV_Enzo_MARECHAL.pdf" target="_blank" rel="noopener"><svg><use href="#download"/></svg>Mon CV</a>
+      <a class="btn small hide-s" href="mailto:marechal.enzo27@gmail.com"><svg><use href="#mail"/></svg>Me contacter</a>
+      <button id="menu" class="icon" aria-expanded="false" aria-label="Ouvrir le menu" aria-controls="nav"><span></span><span></span></button>
+    </div></div></header>
+  <main id="contenu">
+
+    <div class="wrap content">
+
+    <section class="sec">
+      <header class="phead reveal"><p class="kicker">Proxmox VE · mon terrain de test</p><h1>Mon lab à la maison</h1><p class="lead">Un serveur Proxmox sur un PC reconditionné, qui reproduit le réseau d'une petite entreprise : un pare-feu pfSense avec ses VLAN, un contrôleur de domaine, GLPI, la supervision et un poste client. Je l'allume quand je travaille dessus.</p></header>
+      <figure class="fig fig--big reveal">
+        <a href="schemas/homelab.svg" target="_blank" rel="noopener"><img src="schemas/homelab.svg" alt="Schéma du lab : Internet, box, serveur Proxmox avec pfSense, VLAN serveurs (DC01, GLPI, supervision, une machine Debian surveillée), VLAN postes (PC-01), et un snapshot avant chaque modification" width="1256" height="926" loading="lazy"></a>
+        <figcaption>Schéma fait avec Excalidraw · <a href="schemas/homelab.excalidraw" download>fichier source</a></figcaption>
+      </figure>
+    </section>
+    <section class="sec"><h2 class="h">Comment je m'en sers</h2><div class="cards cards--2"><article class="card reveal"><span class="card__ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v10"/><path d="M18.4 6.6a9 9 0 1 1-12.77.04"/></svg></span><div><h4>Allumé quand j'ai du temps</h4><p>Le serveur ne tourne pas en permanence : je l'allume quand j'ai du temps pour avancer sur un sujet, puis je l'éteins.</p></div></article><article class="card reveal"><span class="card__ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m23 7-7 5 7 5z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></span><div><h4>Tester sans risque</h4><p>Un snapshot de la VM avant chaque modification : si je casse, je reviens en arrière en une minute.</p></div></article><article class="card reveal"><span class="card__ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3M12 12V8"/></svg></span><div><h4>Séparer le réseau</h4><p>Un VLAN pour les serveurs, un pour les postes : tout est bloqué entre les deux, sauf ce qui est utile.</p><p class="card__more"><button class="lnk" type="button" data-doc="pfsense">Lire la procédure</button></p></div></article><article class="card reveal"><span class="card__ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span><div><h4>Tout surveiller</h4><p>Zabbix surveille les machines du lab, et Grafana affiche leur état sur un tableau de bord.</p><p class="card__more"><button class="lnk" type="button" data-doc="zabbix-grafana">Lire la procédure</button></p></div></article></div></section>
+    <section class="sec">
+      <h2 class="h">Les machines</h2>
+      <div class="tablewrap reveal"><table class="tbl"><thead><tr><th>Machine</th><th>Rôle</th><th>Système</th><th>Procédure</th></tr></thead><tbody><tr><td>pfSense</td><td>Pare-feu et routeur du lab, VLAN, relais DHCP</td><td>pfSense CE</td><td><button class="lnk" type="button" data-doc="pfsense">lire</button></td></tr><tr><td>DC01</td><td>Active Directory, DNS, DHCP</td><td>Windows Server</td><td><button class="lnk" type="button" data-doc="active-directory">lire</button></td></tr><tr><td>GLPI</td><td>Inventaire du parc et tickets, avec sa base MariaDB</td><td>Debian</td><td><button class="lnk" type="button" data-doc="glpi">lire</button></td></tr><tr><td>SUPERVISION</td><td>Zabbix + Grafana</td><td>Debian 12</td><td><button class="lnk" type="button" data-doc="zabbix-grafana">lire</button></td></tr><tr><td>Mon-Client-Debian</td><td>Machine surveillée par Zabbix (agent)</td><td>Debian 12</td><td><button class="lnk" type="button" data-doc="zabbix-grafana">lire</button></td></tr><tr><td>PC-01</td><td>Poste client membre du domaine</td><td>Windows</td><td><button class="lnk" type="button" data-doc="active-directory">lire</button></td></tr></tbody></table></div>
+    </section>
+    <section class="sec"><h2 class="h">Les procédures du lab</h2><div class="docs"><article class="doc reveal">
+  <button class="doc__cover" type="button" data-doc="active-directory" aria-label="Lire : Active Directory : un domaine, des OU et des comptes en masse"><img src="schemas/ad.svg" alt="" loading="lazy"></button>
+  <div class="doc__body">
+    <p class="doc__kicker">Active Directory · Procédure de 3 pages</p>
+    <h3>Active Directory : un domaine, des OU et des comptes en masse</h3>
+    <p>Le contrôleur de domaine DC01, le DHCP des postes, et les comptes créés depuis un fichier CSV.</p>
+    <p class="doc__files"><span>Fichiers :</span> <a href="scripts/active-directory/creer-comptes.ps1" target="_blank" rel="noopener">creer-comptes.ps1</a> <a href="scripts/active-directory/utilisateurs.csv" target="_blank" rel="noopener">utilisateurs.csv</a></p>
+    <div class="doc__btns"><button class="btn small primary" type="button" data-doc="active-directory">Lire</button><a class="btn small" href="procedures/procedure-active-directory.pdf" target="_blank" rel="noopener">PDF</a></div>
+  </div>
+</article><article class="doc reveal">
+  <button class="doc__cover" type="button" data-doc="glpi" aria-label="Lire : GLPI : l&#x27;inventaire du parc et les tickets"><img src="schemas/glpi.svg" alt="" loading="lazy"></button>
+  <div class="doc__body">
+    <p class="doc__kicker">Gestion de parc · Procédure de 3 pages</p>
+    <h3>GLPI : l&#x27;inventaire du parc et les tickets</h3>
+    <p>Inventaire automatique par l&#x27;agent GLPI et connexion avec les comptes de l&#x27;AD.</p>
+    <p class="doc__files"><span>Fichiers :</span> <a href="scripts/glpi/glpi.conf" target="_blank" rel="noopener">glpi.conf</a></p>
+    <div class="doc__btns"><button class="btn small primary" type="button" data-doc="glpi">Lire</button><a class="btn small" href="procedures/procedure-glpi.pdf" target="_blank" rel="noopener">PDF</a></div>
+  </div>
+</article><article class="doc reveal">
+  <button class="doc__cover" type="button" data-doc="pfsense" aria-label="Lire : pfSense : séparer le réseau du lab en VLAN et filtrer"><img src="schemas/pfsense.svg" alt="" loading="lazy"></button>
+  <div class="doc__body">
+    <p class="doc__kicker">Réseau et sécurité · Procédure de 2 pages</p>
+    <h3>pfSense : séparer le réseau du lab en VLAN et filtrer</h3>
+    <p>Les serveurs et les postes dans deux VLAN, tout bloqué entre les deux sauf l&#x27;utile, et chaque règle testée.</p>
+    
+    <div class="doc__btns"><button class="btn small primary" type="button" data-doc="pfsense">Lire</button><a class="btn small" href="procedures/procedure-pfsense.pdf" target="_blank" rel="noopener">PDF</a></div>
+  </div>
+</article></div></section>
+
+    </div>
+  </main>
+  <footer><div class="wrap between">
+    <span>© 2026 Enzo Marechal · <a href="mailto:marechal.enzo27@gmail.com">marechal.enzo27@gmail.com</a></span>
+    <span><a href="https://github.com/B2ZO0" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/marechal-enzo-7b9ba9261" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.root-me.org/B2ZO" target="_blank" rel="noopener">Root-Me</a></span>
+  </div></footer>
+  <dialog class="reader" id="reader" aria-labelledby="readerTitle">
+    <div class="reader__bar">
+      <strong id="readerTitle">Procédure</strong>
+      <span class="reader__btns">
+        <a class="btn small primary" id="readerPdf" href="#" target="_blank" rel="noopener">PDF</a>
+        <button class="btn small" type="button" id="readerClose">Fermer</button>
+      </span>
+    </div>
+    <div class="reader__pages" id="readerPages"></div>
+  </dialog>
+  <script src="procedures.js?v=6"></script>
+  <script src="app.js?v=6"></script>
+</body>
+</html>

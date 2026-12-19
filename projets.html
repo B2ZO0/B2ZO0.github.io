@@ -1,1 +1,204 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Enzo Marechal</title><meta http-equiv="refresh" content="0;url=index.html?catalogue#projets"></head><body><a href="index.html?catalogue#projets">Consulter le portfolio</a></body></html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projets et procédures · Enzo MARECHAL</title>
+  <meta name="description" content="11 procédures pas à pas et un projet de groupe : GPO, PowerShell, MDT, Vaultwarden, Active Directory, GLPI, pfSense, MariaDB Galera, snapshots Proxmox, Zabbix, Ansible, Cisco, câblage, fibre.">
+  <meta name="author" content="Enzo MARECHAL">
+  <meta name="theme-color" content="#090a0b">
+  <meta property="og:title" content="Projets et procédures · Enzo MARECHAL">
+  <meta property="og:description" content="11 procédures pas à pas et un projet de groupe : GPO, PowerShell, MDT, Vaultwarden, Active Directory, GLPI, pfSense, MariaDB Galera, snapshots Proxmox, Zabbix, Ansible, Cisco, câblage, fibre.">
+  <meta property="og:image" content="https://enzomarechal.fr/enzo.jpeg">
+  <link rel="icon" href="em.svg">
+  <link rel="preload" href="fonts/Geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="base.css?v=1">
+  <link rel="stylesheet" href="style.css?v=9">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="page-projets">
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2.3" y="4.3" width="19.4" height="15.4" rx="3"/><path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+    <filter id="portrait" color-interpolation-filters="sRGB" x="0%" y="0%" width="100%" height="100%"><feColorMatrix type="matrix" values=".265 .9 .115 0 -.19 .265 .9 .115 0 -.19 .265 .9 .115 0 -.19  4 5 4 0 -.53"/></filter>
+  </svg>
+  <header><div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Enzo Marechal · Accueil"><img src="em.svg" alt="" width="67"></a>
+    <nav id="nav" aria-label="Navigation principale">
+<a href="index.html">Accueil</a>
+<a href="projets.html" aria-current="page">Projets</a>
+<a href="lab.html">Mon lab</a>
+<a href="parcours.html">Parcours</a>
+<a href="veille.html">Veille</a>
+    </nav>
+    <div class="tools">
+      <a class="btn small" href="CV_Enzo_MARECHAL.pdf" target="_blank" rel="noopener"><svg><use href="#download"/></svg>Mon CV</a>
+      <a class="btn small hide-s" href="mailto:marechal.enzo27@gmail.com"><svg><use href="#mail"/></svg>Me contacter</a>
+      <button id="menu" class="icon" aria-expanded="false" aria-label="Ouvrir le menu" aria-controls="nav"><span></span><span></span></button>
+    </div></div></header>
+  <main id="contenu">
+
+    <div class="wrap content">
+
+    <section class="sec">
+      <header class="phead reveal"><p class="kicker">26 projets · 11 procédures</p><h1>Mes projets</h1><p class="lead">Du Bac Pro à aujourd'hui : ce que j'ai fait en entreprise, en formation et dans mon lab. Les plus importants ont leur procédure complète, avec un schéma et les commandes.</p></header>
+      <p class="jump reveal"><a href="#entreprise">En entreprise</a><a href="#lab">Dans mon lab</a><a href="#bts">BTS SIO</a><a href="#bacpro">Bac Pro</a><a href="#perso">Projet perso</a></p>
+    </section>
+    <section class="sec" id="entreprise"><h2 class="h">En entreprise et en stage</h2><div class="docs"><article class="doc reveal">
+  <button class="doc__cover" type="button" data-doc="mdt-wds" aria-label="Lire : Installer Windows automatiquement avec MDT et WDS"><img src="schemas/mdt.svg" alt="" loading="lazy"></button>
+  <div class="doc__body">
+    <p class="doc__kicker">Déploiement · Procédure de 3 pages</p>
+    <h3>Installer Windows automatiquement avec MDT et WDS</h3>
+    <p>Le PC démarre sur le réseau et s&#x27;installe seul : Windows, pilotes du modèle, logiciels, domaine.</p>
+    <p class="doc__files"><span>Fichiers :</span> <a href="scripts/mdt-wds/CustomSettings.ini" target="_blank" rel="noopener">CustomSettings.ini</a></p>
+    <div class="doc__btns"><button class="btn small primary" type="button" data-doc="mdt-wds">Lire</button><a class="btn small" href="procedures/procedure-mdt-wds.pdf" target="_blank" rel="noopener">PDF</a></div>
+  </div>
+</article><article class="doc reveal">
+  <button class="doc__cover" type="button" data-doc="vaultwarden" aria-label="Lire : Un gestionnaire de mots de passe pour l&#x27;équipe : Vaultwarden"><img src="schemas/vaultwarden.svg" alt="" loading="lazy"></button>
+  <div class="doc__body">
+    <p class="doc__kicker">Sécurité · Procédure de 3 pages</p>
+    <h3>Un gestionnaire de mots de passe pour l&#x27;équipe : Vaultwarden</h3>
+    <p>Docker, HTTPS, comptes sur invitation, double authentification, sauvegarde testée.</p>
+    <p class="doc__files"><span>Fichiers :</span> <a href="scripts/vaultwarden/compose.yaml" target="_blank" rel="noopener">compose.yaml</a> <a href="scripts/vaultwarden/Caddyfile" target="_blank" rel="noopener">Caddyfile</a> <a href="scripts/vaultwarden/sauvegarde.sh" target="_blank" rel="noopener">sauvegarde.sh</a></p>
+    <div class="doc__btns"><button class="btn small primary" type="button" data-doc="vaultwarden">Lire</button><a class="btn small" href="procedures/procedure-vaultwarden.pdf" target="_blank" rel="noopener">PDF</a></div>
+  </div>
+</article></div><div class="pcards"><article class="pcard reveal"><span class="card__ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><div><p class="pcard__ctx">Stage · Chauvin Arnoux · 2023</p><h4>Chiffrement des postes avec Cryhod</h4><p>Mise en place du chiffrement des postes avec Cryhod et rédaction de la documentation, déploiement de postes avec MDT, configuration de switchs.</p><p class="pcard__tools">Cryhod · MDT · switchs · VLAN</p></div></article><article class="pcard reveal"><span class="card__ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span><div><p class="pcard__ctx">Stage · Cœur Côte Fleurie · 2023</p><h4>Zabbix pour superviser le réseau</h4><p>Installation de Zabbix et ajout des équipements réseau. C'est là que j'ai découvert la supervision.</p><p class="pcard__tools">Zabbix · Linux · réseau</p></div></article></div></section>
+    <section class="sec" id="lab"><h2 class="h">Dans mon lab</h2><p class="reveal">Les machines de <a href="lab.html">mon lab Proxmox</a>, chacune avec sa procédure.</p><div class="docs"><article class="doc reveal">
+  <button class="doc__cover" type="button" data-doc="active-directory" aria-label="Lire : Active Directory : un domaine, des OU et des comptes en masse"><img src="schemas/ad.svg" alt="" loading="lazy"></button>
+  <div class="doc__body">
+    <p class="doc__kicker">Active Directory · Procédure de 3 pages</p>
+    <h3>Active Directory : un domaine, des OU et des comptes en masse</h3>
+    <p>Le contrôleur de domaine DC01, le DHCP des postes, et les comptes créés depuis un fichier CSV.</p>
+    <p class="doc__files"><span>Fichiers :</span> <a href="scripts/active-directory/creer-comptes.ps1" target="_blank" rel="noopener">creer-comptes.ps1</a> <a href="scripts/active-directory/utilisateurs.csv" target="_blank" rel="noopener">utilisateurs.csv</a></p>
+    <div class="doc__btns"><button class="btn small primary" type="button" data-doc="active-directory">Lire</button><a class="btn small" href="procedures/procedure-active-directory.pdf" target="_blank" rel="noopener">PDF</a></div>
+  </div>
+</article><article class="doc reveal">
+  <button class="doc__cover" type="button" data-doc="glpi" aria-label="Lire : GLPI : l&#x27;inventaire du parc et les tickets"><img src="schemas/glpi.svg" alt="" loading="lazy"></button>
+  <div class="doc__body">
+    <p class="doc__kicker">Gestion de parc · Procédure de 3 pages</p>
+    <h3>GLPI : l&#x27;inventaire du parc et les tickets</h3>
+    <p>Inventaire automatique par l&#x27;agent GLPI et connexion avec les comptes de l&#x27;AD.</p>
+    <p class="doc__files"><span>Fichiers :</span> <a href="scripts/glpi/glpi.conf" target="_blank" rel="noopener">glpi.conf</a></p>
+    <div class="doc__btns"><button class="btn small primary" type="button" data-doc="glpi">Lire</button><a class="btn small" href="procedures/procedure-glpi.pdf" target="_blank" rel="noopener">PDF</a></div>
+  </div>
+</article><article class="doc reveal">
+  <button class="doc__cover" type="button" data-doc="pfsense" aria-label="Lire : pfSense : séparer le réseau du lab en VLAN et filtrer"><img src="schemas/pfsense.svg" alt="" loading="lazy"></button>
+  <div class="doc__body">
+    <p class="doc__kicker">Réseau et sécurité · Procédure de 2 pages</p>
+    <h3>pfSense : séparer le réseau du lab en VLAN et filtrer</h3>
+    <p>Les serveurs et les postes dans deux VLAN, tout bloqué entre les deux sauf l&#x27;utile, et chaque règle testée.</p>
+    
+    <div class="doc__btns"><button class="btn small primary" type="button" data-doc="pfsense">Lire</button><a class="btn small" href="procedures/procedure-pfsense.pdf" target="_blank" rel="noopener">PDF</a></div>
+  </div>
+</article></div></section>
+    <section class="sec" id="bts">
+      <h2 class="h">Formation BTS SIO</h2>
+      <p class="reveal">Le gros projet de l'année : avec trois camarades, une infrastructure complète sur deux pods, avec ses VLAN, sa DMZ et une base Galera répartie sur les deux sites. Puis l'automatisation avec Ansible, présentée à l'épreuve E6 avec la supervision Zabbix + Grafana. Les autres ateliers (Active Directory, GLPI, pfSense) sont devenus les machines de <a href="lab.html">mon lab</a>.</p>
+      <div class="docs"><article class="doc reveal">
+  <button class="doc__cover" type="button" data-doc="projet-2-pods" aria-label="Lire : Une infrastructure complète sur deux pods"><img src="schemas/pods.svg" alt="" loading="lazy"></button>
+  <div class="doc__body">
+    <p class="doc__kicker">Projet de groupe · 4 élèves · 1 an · Projet de 2 pages</p>
+    <h3>Une infrastructure complète sur deux pods</h3>
+    <p>Dans chaque pod : routeur, switch, pfSense, AD, GLPI, supervision, NAS et un serveur web Apache en DMZ (VLAN 40). Une base Galera répartie sur les deux pods, reliés par IPsec.</p>
+    
+    <div class="doc__btns"><button class="btn small primary" type="button" data-doc="projet-2-pods">Lire</button><a class="btn small" href="procedures/procedure-projet-2-pods.pdf" target="_blank" rel="noopener">PDF</a></div>
+  </div>
+</article><article class="doc reveal">
+  <button class="doc__cover" type="button" data-doc="mariadb-galera" aria-label="Lire : La base des deux pods : MariaDB Galera et HAProxy"><img src="schemas/galera.svg" alt="" loading="lazy"></button>
+  <div class="doc__body">
+    <p class="doc__kicker">Projet BTS · base de données · Procédure de 3 pages</p>
+    <h3>La base des deux pods : MariaDB Galera et HAProxy</h3>
+    <p>Trois nœuds sur deux sites, une seule adresse pour les sites web, et la bascule si un nœud tombe.</p>
+    <p class="doc__files"><span>Fichiers :</span> <a href="scripts/mariadb-galera/60-galera.cnf" target="_blank" rel="noopener">60-galera.cnf</a> <a href="scripts/mariadb-galera/haproxy.cfg" target="_blank" rel="noopener">haproxy.cfg</a></p>
+    <div class="doc__btns"><button class="btn small primary" type="button" data-doc="mariadb-galera">Lire</button><a class="btn small" href="procedures/procedure-mariadb-galera.pdf" target="_blank" rel="noopener">PDF</a></div>
+  </div>
+</article><article class="doc reveal">
+  <button class="doc__cover doc__cover--shot" type="button" data-doc="ansible-proxmox" aria-label="Lire : Déployer 3 serveurs d&#x27;un coup avec Ansible sur Proxmox"><img src="img/ansible-recap-annote.jpg" alt="" loading="lazy"><span class="doc__badge">capture de mon lab</span></button>
+  <div class="doc__body">
+    <p class="doc__kicker">Automatisation · Procédure de 4 pages</p>
+    <h3>Déployer 3 serveurs d&#x27;un coup avec Ansible sur Proxmox</h3>
+    <p>Une commande, trois serveurs prêts en moins de 3 minutes.</p>
+    <p class="doc__files"><span>Fichiers :</span> <a href="https://github.com/B2ZO0/Projet-ServeurMC-Ansible" target="_blank" rel="noopener">Projet-ServeurMC-Ansible sur GitHub</a></p>
+    <div class="doc__btns"><button class="btn small primary" type="button" data-doc="ansible-proxmox">Lire</button><a class="btn small" href="procedures/procedure-ansible-proxmox.pdf" target="_blank" rel="noopener">PDF</a></div>
+  </div>
+</article><article class="doc reveal">
+  <button class="doc__cover" type="button" data-doc="zabbix-grafana" aria-label="Lire : Superviser ses serveurs avec Zabbix et Grafana"><img src="img/grafana-annote.jpg" alt="" loading="lazy"></button>
+  <div class="doc__body">
+    <p class="doc__kicker">Supervision · projet BTS · Procédure de 4 pages</p>
+    <h3>Superviser ses serveurs avec Zabbix et Grafana</h3>
+    <p>Être prévenu quand un serveur va mal, avant les utilisateurs.</p>
+    <p class="doc__files"><span>Fichiers :</span> <a href="scripts/zabbix-grafana/zabbix_agentd.conf" target="_blank" rel="noopener">zabbix_agentd.conf</a></p>
+    <div class="doc__btns"><button class="btn small primary" type="button" data-doc="zabbix-grafana">Lire</button><a class="btn small" href="procedures/procedure-zabbix-grafana.pdf" target="_blank" rel="noopener">PDF</a></div>
+  </div>
+</article></div>
+      <div class="pcards"><article class="pcard reveal"><span class="card__ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><rect x="9" y="11" width="6" height="5" rx="1"/><path d="M10 11V9a2 2 0 1 1 4 0v2"/></svg></span><div><p class="pcard__ctx">Formation BTS SIO · atelier</p><h4>Relier deux sites avec un VPN IPsec</h4><p>Un pfSense sur chaque site, un tunnel IPsec, des règles sur le tunnel, et le DNS de l'agence redirigé vers le contrôleur de domaine du siège.</p><p class="pcard__tools">pfSense · IPsec · routage · Active Directory</p></div></article><article class="pcard reveal"><span class="card__ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><div><p class="pcard__ctx">Formation BTS SIO · atelier</p><h4>Journaux de sécurité avec Wazuh</h4><p>Wazuh sur Debian et des agents sur les serveurs Windows et Linux, pour rassembler les journaux de sécurité au même endroit.</p><p class="pcard__tools">Wazuh · Debian · Windows Server</p></div></article></div>
+    </section>
+    <section class="sec" id="bacpro">
+      <h2 class="h">Bac Pro Systèmes Numériques</h2>
+      <p class="reveal">Les bases du métier : le câble, la fibre et les switchs. Tout ce que j'ai appris au lycée est dans <a href="parcours.html#bacpro">mon parcours</a>.</p>
+      <div class="docs"><article class="doc reveal">
+  <button class="doc__cover" type="button" data-doc="cisco-vlan" aria-label="Lire : Switchs Cisco : VLAN, trunk et routage entre VLAN"><img src="schemas/cisco.svg" alt="" loading="lazy"></button>
+  <div class="doc__body">
+    <p class="doc__kicker">Réseau · Procédure de 3 pages</p>
+    <h3>Switchs Cisco : VLAN, trunk et routage entre VLAN</h3>
+    <p>Trois réseaux séparés sur un même switch, qui ne se parlent que par le routeur.</p>
+    <p class="doc__files"><span>Fichiers :</span> <a href="scripts/cisco-vlan/SW1.txt" target="_blank" rel="noopener">SW1.txt</a> <a href="scripts/cisco-vlan/R1.txt" target="_blank" rel="noopener">R1.txt</a></p>
+    <div class="doc__btns"><button class="btn small primary" type="button" data-doc="cisco-vlan">Lire</button><a class="btn small" href="procedures/procedure-cisco-vlan.pdf" target="_blank" rel="noopener">PDF</a></div>
+  </div>
+</article><article class="doc reveal">
+  <button class="doc__cover" type="button" data-doc="cablage-baie" aria-label="Lire : Câbler une baie de brassage et faire la recette"><img src="schemas/baie.svg" alt="" loading="lazy"></button>
+  <div class="doc__body">
+    <p class="doc__kicker">Câblage · Procédure de 2 pages</p>
+    <h3>Câbler une baie de brassage et faire la recette</h3>
+    <p>De la baie aux prises murales, en T568B, chaque lien testé et étiqueté.</p>
+    
+    <div class="doc__btns"><button class="btn small primary" type="button" data-doc="cablage-baie">Lire</button><a class="btn small" href="procedures/procedure-cablage-baie.pdf" target="_blank" rel="noopener">PDF</a></div>
+  </div>
+</article><article class="doc reveal">
+  <button class="doc__cover" type="button" data-doc="fibre-optique" aria-label="Lire : Raccorder et tester une fibre optique"><img src="schemas/fibre.svg" alt="" loading="lazy"></button>
+  <div class="doc__body">
+    <p class="doc__kicker">Fibre optique · Procédure de 2 pages</p>
+    <h3>Raccorder et tester une fibre optique</h3>
+    <p>Cliver, souder par fusion, protéger, puis mesurer la perte et trouver un défaut.</p>
+    
+    <div class="doc__btns"><button class="btn small primary" type="button" data-doc="fibre-optique">Lire</button><a class="btn small" href="procedures/procedure-fibre-optique.pdf" target="_blank" rel="noopener">PDF</a></div>
+  </div>
+</article></div>
+      <div class="pcards"><article class="pcard reveal"><span class="card__ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg></span><div><p class="pcard__ctx">Bac Pro SN · projet de groupe · 2 ans</p><h4>Chef-d'œuvre : le réseau d'une petite entreprise</h4><p>Choisir le matériel avec un budget, faire le plan d'adressage, câbler, configurer switch, routeur et borne Wi-Fi, installer un serveur de fichiers, puis présenter devant un jury.</p><p class="pcard__tools">Cisco · câblage · Wi-Fi · Windows Server</p></div></article><article class="pcard reveal"><span class="card__ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13a10 10 0 0 1 14 0M8.5 16.5a5 5 0 0 1 7 0M2 9.5a15 15 0 0 1 20 0M12 20h.01"/></svg></span><div><p class="pcard__ctx">Bac Pro SN · TP</p><h4>Wi-Fi personnel et Wi-Fi invités</h4><p>Deux réseaux Wi-Fi, chacun sur son VLAN, WPA2 pour le personnel, invités isolés, et des mesures de couverture dans les salles.</p><p class="pcard__tools">borne Wi-Fi · WPA2 · VLAN · PoE</p></div></article><article class="pcard reveal"><span class="card__ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m23 7-7 5 7 5z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></span><div><p class="pcard__ctx">Bac Pro SN · TP</p><h4>Vidéosurveillance IP</h4><p>Trois caméras IP alimentées par le switch (PoE), un VLAN dédié, un enregistreur et un accès en lecture seule.</p><p class="pcard__tools">caméras IP · PoE · NVR · VLAN</p></div></article><article class="pcard reveal"><span class="card__ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span><div><p class="pcard__ctx">Bac Pro SN · TP</p><h4>Téléphonie sur IP</h4><p>Un standard téléphonique logiciel sur un serveur, un compte par poste, des téléphones IP et la messagerie vocale.</p><p class="pcard__tools">IPBX · SIP · téléphones IP</p></div></article><article class="pcard reveal"><span class="card__ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/></svg></span><div><p class="pcard__ctx">Bac Pro SN · TP</p><h4>Premier serveur Windows</h4><p>Une salle de 12 postes : domaine Active Directory, comptes élèves, DHCP et dossiers partagés par classe.</p><p class="pcard__tools">Windows Server · AD · DHCP · partages</p></div></article><article class="pcard reveal"><span class="card__ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94z"/></svg></span><div><p class="pcard__ctx">Bac Pro SN · atelier</p><h4>Atelier maintenance de PC</h4><p>Diagnostic des pannes, remplacement de composants, passage au SSD, réinstallation, et une fiche d'intervention pour chaque PC.</p><p class="pcard__tools">matériel PC · SSD · Windows</p></div></article></div>
+    </section>
+    <section class="sec" id="perso">
+      <h2 class="h">Projet perso</h2>
+      <div class="proj reveal">
+        <figure class="fig proj__img"><img src="img/netcockpit.jpg" alt="Écran d'accueil de NetCockpit avec des données de démonstration" width="1400" height="788" loading="lazy"><figcaption>Données de démonstration : les noms et les adresses sont fictifs.</figcaption></figure>
+        <div>
+          <h3>NetCockpit</h3>
+          <p>Un tableau de bord open source qui regroupe au même endroit la carte du réseau, l'état des serveurs et les alertes. Une seule commande l'installe avec Prometheus, Grafana, Loki et Zabbix. Il est cité dans la liste Awesome Proxmox VE.</p>
+          <div class="doc__btns"><a class="btn small primary" href="https://b2zo0.github.io/netcockpit/" target="_blank" rel="noopener">Voir la démo</a><a class="btn small" href="https://github.com/B2ZO0/netcockpit" target="_blank" rel="noopener">Code sur GitHub</a></div>
+        </div>
+      </div>
+      <div class="pcards"><article class="pcard reveal"><span class="card__ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="m7 9 3 3-3 3M13 15h4"/></svg></span><div><p class="pcard__ctx">Projet perso · GitHub</p><h4>sysadmin-toolbox</h4><p>Un module PowerShell avec mes commandes de tous les jours : disques, redémarrages en attente, services, ports, certificats.</p><p class="pcard__tools">PowerShell</p><p class="card__more"><a href="https://github.com/B2ZO0/sysadmin-toolbox" target="_blank" rel="noopener">Voir sur GitHub</a></p></div></article><article class="pcard reveal"><span class="card__ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><div><p class="pcard__ctx">Projet perso · GitHub</p><h4>ad-audit-report</h4><p>Un script PowerShell en lecture seule qui fait le bilan d'un Active Directory : comptes inactifs, mots de passe qui n'expirent jamais, groupes à privilèges.</p><p class="pcard__tools">PowerShell · Active Directory</p><p class="card__more"><a href="https://github.com/B2ZO0/ad-audit-report" target="_blank" rel="noopener">Voir sur GitHub</a></p></div></article><article class="pcard reveal"><span class="card__ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><div><p class="pcard__ctx">Projet perso · sécurité</p><h4>Challenges Root-Me</h4><p>M'entraîner à la sécurité de façon légale : réseau, web, systèmes, analyse de captures réseau.</p><p class="pcard__tools">Root-Me · Wireshark · Linux</p><p class="card__more"><a href="https://www.root-me.org/B2ZO" target="_blank" rel="noopener">Mon profil Root-Me</a></p></div></article></div>
+    </section>
+
+    </div>
+  </main>
+  <footer><div class="wrap between">
+    <span>© 2026 Enzo Marechal · <a href="mailto:marechal.enzo27@gmail.com">marechal.enzo27@gmail.com</a></span>
+    <span><a href="https://github.com/B2ZO0" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/marechal-enzo-7b9ba9261" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.root-me.org/B2ZO" target="_blank" rel="noopener">Root-Me</a></span>
+  </div></footer>
+  <dialog class="reader" id="reader" aria-labelledby="readerTitle">
+    <div class="reader__bar">
+      <strong id="readerTitle">Procédure</strong>
+      <span class="reader__btns">
+        <a class="btn small primary" id="readerPdf" href="#" target="_blank" rel="noopener">PDF</a>
+        <button class="btn small" type="button" id="readerClose">Fermer</button>
+      </span>
+    </div>
+    <div class="reader__pages" id="readerPages"></div>
+  </dialog>
+  <script src="procedures.js?v=6"></script>
+  <script src="app.js?v=6"></script>
+</body>
+</html>
